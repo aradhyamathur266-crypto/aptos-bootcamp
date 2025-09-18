@@ -1,0 +1,15 @@
+[package]
+name = "Aptos-Bootcamp"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "0x7fc6be012bdf809312502a1b21fa6dc092b675fd5d2cba4fcc4c9ae0e34912a5"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
